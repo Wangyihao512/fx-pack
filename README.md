@@ -117,10 +117,12 @@ fx-pack/
 │  ├─ KR4ImportProbe.cs          KR4 三步重建管线
 │  └─ LayaAtlasImporter.cs       SSHG 三步重建管线
 │
-├─ preview/                      预览图
+├─ preview/                      预览图与验证证据
 │  ├─ kr4_atlas_sheet.png        40 格图集缩略
 │  ├─ sshg_atlas_sheet.png       40 格图集缩略
-│  └─ sshg_fx_categories.png     4×10 分类抽样
+│  ├─ sshg_fx_categories.png     4×10 分类抽样
+│  ├─ PROOF_kr4_unity_playback.png   KR4 特效 Unity 逐帧渲染证据
+│  └─ PROOF_sshg_unity_playback.png  SSHG 特效 Unity 逐帧渲染证据
 │
 ├─ tools/                        转换脚本
 │  ├─ laya.py                    ★ KTX(ETC2A8) + LayaAir atlas 解析核心
@@ -162,6 +164,13 @@ var pivot = new Vector2(0.5f - fr.ox/fr.w, 0.5f + fr.oy/fr.h);
 ```
 
 实测：**481 图集 / 22106 Sprite / 2332 AnimationClip**，零报错。
+
+### 实测验证证据
+
+| 证据图 | 内容 |
+|---|---|
+| `preview/PROOF_kr4_unity_playback.png` | 上排 6 帧：火球起爆→火团膨胀→黑烟翻滚→余烬消散；下排 3 帧：粒子系统烟雾扩散 |
+| `preview/PROOF_sshg_unity_playback.png` | Abraham `effect_jian` 技能 15 帧完整序列，叶片旋转与轨迹连贯 |
 
 ### 执行
 
