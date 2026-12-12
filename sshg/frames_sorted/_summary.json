@@ -1,0 +1,34 @@
+{
+  "misc": {
+    "files": 8200,
+    "mb": 62.09
+  },
+  "skill": {
+    "files": 5117,
+    "mb": 176.41
+  },
+  "uniqueskill": {
+    "files": 2213,
+    "mb": 99.5
+  },
+  "attack": {
+    "files": 1171,
+    "mb": 24.65
+  },
+  "effect": {
+    "files": 1051,
+    "mb": 33.7
+  },
+  "hit": {
+    "files": 235,
+    "mb": 7.24
+  },
+  "buff": {
+    "files": 52,
+    "mb": 2.48
+  },
+  "particle": {
+    "files": 42,
+    "mb": 1.86
+  }
+}

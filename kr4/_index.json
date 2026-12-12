@@ -1,0 +1,50 @@
+{
+ "animations": {
+  "total": 957,
+  "by_category": {
+   "Enemies": 248,
+   "Fx": 20,
+   "Heroes": 190,
+   "Items": 34,
+   "Levels": 43,
+   "Powers": 9,
+   "Races": 317,
+   "Reinforcement": 31,
+   "Specials": 61,
+   "(root)": 4
+  }
+ },
+ "atlases": {
+  "total": 142,
+  "png": 71,
+  "plist": 71
+ },
+ "particles": {
+  "total": 2
+ },
+ "cleanup_log": {
+  "deleted_by_lead": {
+   "animations": {
+    "Comics": 11,
+    "GUI": 8,
+    "Map": 41,
+    "MainMenu": 10,
+    "Splash": 1,
+    "Tutorial": 1,
+    "Levels_nonfx": 116
+   },
+   "atlases": {
+    "HD/Gameplay/Comics": 24,
+    "HD/Gameplay/Gui": 8,
+    "HD/Map": 26,
+    "HD/MainScreen": 4,
+    "HD/Splash": 4,
+    "HD/Common": 4,
+    "HD/Gameplay/Levels_png": 36,
+    "HD/Gameplay/Levels_dangling_plist": 36
+   }
+  },
+  "reason": "只保留模型/动画/特效，移除剧情、UI、地图、关卡背景等非特效资源",
+  "restore": "git checkout HEAD~1 -- kr4 (从首个提交恢复)"
+ }
+}
